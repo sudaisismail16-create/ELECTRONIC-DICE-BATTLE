@@ -1,0 +1,2 @@
+# Force GitHub to count Logisim circuit maps in the language statistics bar
+*.circ linguist-language=Verilog
